@@ -1,0 +1,35 @@
+{
+    // Use IntelliSense para saber los atributos posibles.
+    // Mantenga el puntero para ver las descripciones de los existentes.
+    // Para más información, visite: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Flutter (Debug Mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "debug",
+            // ==========================================================
+            // == ESTA ES LA LÍNEA QUE SOLUCIONARÁ EL PROBLEMA ==
+            // Le dice al depurador que se enlace a un puerto de host del sistema,
+            // mejorando drásticamente la fiabilidad de la conexión de red.
+            "args": [
+                "--host-vmservice-port",
+                "0"
+            ]
+            // ==========================================================
+        },
+        {
+            "name": "Flutter (Profile Mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "Flutter (Release Mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
